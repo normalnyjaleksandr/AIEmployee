@@ -49,7 +49,8 @@ bash scripts/setup.sh
 
 Или вручную:
 bash
-
+```
 cd scripts
 pip install -r requirements.txt
 python3 project_manager.py
+```
