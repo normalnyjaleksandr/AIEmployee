@@ -1,4 +1,14 @@
 {
   "image": "mcr.microsoft.com/devcontainers/universal:2",
-  "features": {}
+  "features": {},
+  // Секрет для переменной окружения внутри контейнера
+  "secrets": {
+    "gh-token": "${{ secrets.GH_TOKEN }}"
+  },
+
+  "remoteEnv": {
+    // Переменные, доступные прямо из терминала Codespace
+    // Это работает аналогично .bashrc, но переменные доступны через ${REMOTE_ENV_VAR}
+    "GH_TOKEN": "${{ secrets.GH_TOKEN }}"
+  }
 }
