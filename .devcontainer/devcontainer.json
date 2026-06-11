@@ -8,6 +8,6 @@
   "remoteEnv": {
     // Переменные, доступные прямо из терминала Codespace
     // Это работает аналогично .bashrc, но переменные доступны через ${REMOTE_ENV_VAR}
-    "GH_TOKEN": "${{ secrets.GH_TOKEN }}"
+    "GH_TOKEN": "${GH_TOKEN}"
   }
 }
